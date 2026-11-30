@@ -2,6 +2,11 @@
 
 All user-facing API coverage changes for this project are tracked here.
 
+## [1.0.3] - 2026-11-30
+
+### Changed
+- Update several dependencies to address recent CVEs. Note that Tomcat currently does not have a release that resolves CVE-2026-133325, but they plan to resolve it in 11.0.30.
+
 ## [1.0.2] - 2026-10-17
 
 ### Changed
